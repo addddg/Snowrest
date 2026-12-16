@@ -1,0 +1,34 @@
+#include <windows.h>
+1 RT_MANIFEST "app.manifest"
+101 ICON "../../assets/snowrest.ico"
+102 RCDATA "../../assets/winter.png"
+103 RCDATA "../../assets/pets/idle.png"
+104 RCDATA "../../assets/pets/step.png"
+105 RCDATA "../../assets/pets/cheer.png"
+106 RCDATA "../../assets/pets/sleep.png"
+107 RCDATA "../../assets/pets/float.png"
+1 VERSIONINFO
+ FILEVERSION 1,1,0,0
+ PRODUCTVERSION 1,1,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+ FILESUBTYPE 0
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "ProductName", "Snowrest\0"
+   VALUE "FileDescription", "Snowrest Desktop Snow\0"
+   VALUE "FileVersion", "1.1.0\0"
+   VALUE "ProductVersion", "1.1.0\0"
+   VALUE "OriginalFilename", "Snowrest.exe\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409,1200
+ END
+END

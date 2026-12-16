@@ -1,0 +1,12 @@
+Snowrest  |  Windows 10 / 11
+
+1. Right-click the downloaded ZIP, choose Extract All, then click Extract.
+2. Open the extracted folder and double-click the blue snowflake named Snowrest or Snowrest.exe.
+3. Snow starts automatically. Press the Windows key and D together to see your desktop.
+
+For snow over your browser, turn on Snow over windows.
+To choose a companion, open Winter pets and click a character.
+To clear snow, click Sweep and drag on the desktop. Press Esc to put the broom away.
+
+The × button hides the panel. Double-click Snowrest again to bring it back.
+Click Quit at the bottom left to close the app completely.

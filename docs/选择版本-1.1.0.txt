@@ -1,0 +1,12 @@
+雪栖  |  Windows 10 / 11
+
+大多数电脑请打开 Windows-x64 文件夹，双击蓝色雪花图标 Snowrest。
+按住 Windows 键再按 D，回到桌面就能看到雪。
+
+只有 32 位 Windows 10 选 Windows-x86，ARM 电脑选 Windows-arm64。
+不确定时，可在「设置 → 系统 → 关于 → 系统类型」查看。
+只打开一个版本即可。右上角 × 收起面板，左下角「退出」关闭程序。
+
+For most PCs, open Windows-x64 and double-click Snowrest.
+Choose Windows-x86 for 32-bit Windows 10 or Windows-arm64 for ARM devices.
+Only run one copy. Press Windows+D to see your desktop. Click Quit to close.

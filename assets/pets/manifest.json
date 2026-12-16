@@ -1,0 +1,99 @@
+{
+  "style_anchor": "Four original winter toys, clockwise from top left: mint snow robot, cobalt whale, violet arctic fox, russet hedgehog. Chunky ink lines and cel highlights. The idle sheet is the visual reference for all actions.",
+  "assets": [
+    {
+      "id": "idle",
+      "kind": "sprite",
+      "usage": "Windows pet atlas, resting and avatar art",
+      "target_path": "assets/pets/idle.png",
+      "raw_path": "assets/pets/raw/idle.png",
+      "dimensions": "640x640",
+      "format": "png",
+      "transparent": true,
+      "alpha_strategy": "hard-cutout",
+      "prompt": "Create one square transparent 2x2 character sprite sheet, four completely original hand-drawn chibi winter companions for a cozy snowing desktop. ONE character per exact quadrant centered at 25/25,75/25,25/75,75/75 percent of the canvas, all of similar height. Each entire character fills roughly 78% of its quadrant height. Leave generous empty transparent margins on all four edges and a clear cross of empty space separating rows and columns. No panels or lines. Each character is seen front on, feet apart standing, calm and adorable with hands down, eyes open, happy, full body entirely visible with boots. \nTop left: tiny ivory robot with a glossy black oval face screen and two luminous cyan capsule eyes, mint green knit cable beanie with cream pompom, matching teal scarf and mittens, little cream puffer coat and boots. Top right: cobalt blue baby whale with white cheeks, blush and a curled little tail fluke sticking out to its right, wearing a sky blue knit pompom hat, vivid orange scarf, royal blue duffel coat with wood toggles, snow boots. Bottom left: fluffy bright terracotta orange hedgehog, spiky starburst-shaped russet mane around its round light apricot face, little black button eyes and nose, orange winter earmuffs, warm cream scarf and cinnamon shearling jacket, tiny brown boots. Bottom right: magical violet and periwinkle baby arctic fox with pointy purple ears, white muzzle, curled fluffy gradient purple tail, purple hooded winter cape with cream fur trim, a single golden four-point star clasp, dark indigo mittens and boots.\nArt direction: iconic collectible designer vinyl toys in Japanese picture book illustration. Oversized heads, tiny short stout bodies, soft blush, simple thick clean dark indigo outlines, very legible silhouettes when tiny, subtle warm highlights, softly shaded cel colors, careful knit details, polished high contrast, rich saturated colors, cozy quality. No words, no text, no icons, no brand marks, no external accessories, no scenery, no floor, no shadows cast onto the background, no stickers around them or detached elements. Transparent background with real alpha channel, not a checkerboard.",
+      "status": "accepted",
+      "notes": "Native alpha. The supplied 640 x 640 PNG is ready to build. Each of the four characters is in a separate quadrant."
+    },
+    {
+      "id": "step",
+      "kind": "sprite",
+      "usage": "Windows pet atlas, walking",
+      "target_path": "assets/pets/step.png",
+      "raw_path": "assets/pets/raw/step.png",
+      "dimensions": "640x640",
+      "format": "png",
+      "transparent": true,
+      "alpha_strategy": "hard-cutout",
+      "prompt": "Use the reference idle sprite sheet and redraw these exact same four little winter companions in a new pose for the next frame of their animation. Same single square 2 by 2 transparent sprite sheet. Every character changes pose now. Mid-stride, walking toward the RIGHT of the picture in an energetic three-quarter view. Both eyes visible, heads turned a little to the right. One boot raised forward, other boot behind, opposite little mitten extended, scarves flowing back. Whale and fox tails trail on their left. Bright open eyes and happy. Preserve their exact designs, colors, proportions, accessories, coats, outlines, shading and polished soft cel storybook style. Same grid assignment: top left mint pom pom beanie white robot, top right blue baby whale in orange scarf and blue pompom hat, bottom left russet spiky hedgehog with earmuffs and cream scarf, bottom right violet fluffy fox with gold star. Keep all four complete individual silhouettes inside their precise quadrants and separated with wide empty transparent gutters. Each character should be centered in its own cell, 78% or less of the cell size. No pixels on the edges or across the center dividing axes. No scenery, words, motion lines, drop shadow, ground, props, effects, letters, stars outside their clothing, panel lines or dividers. True transparent background.",
+      "status": "accepted",
+      "notes": "Native alpha. The supplied 640 x 640 PNG is ready to build. Each of the four characters is in a separate quadrant.",
+      "references": [
+        {
+          "id": "idle",
+          "role": "character"
+        }
+      ]
+    },
+    {
+      "id": "cheer",
+      "kind": "sprite",
+      "usage": "Windows pet atlas, hopping and reacting to a click",
+      "target_path": "assets/pets/cheer.png",
+      "raw_path": "assets/pets/raw/cheer.png",
+      "dimensions": "640x640",
+      "format": "png",
+      "transparent": true,
+      "alpha_strategy": "hard-cutout",
+      "prompt": "Use the reference idle sprite sheet and redraw these exact same four little winter companions in a new pose for the next frame of their animation. Same single square 2 by 2 transparent sprite sheet. Every character changes pose now. JOYFUL HOP, all four are front-facing, eyes tightly smiling in cute upside down U shapes (the two cyan robot eyes too), mouths happy laughing. Each is jumping for joy with both arms spread high and outward above shoulder height, little boots lifted, one knee bent, ears and tails bouncing. Preserve their exact designs, colors, proportions, accessories, coats, outlines, shading and polished soft cel storybook style. Same grid assignment: top left mint pom pom beanie white robot, top right blue baby whale in orange scarf and blue pompom hat, bottom left russet spiky hedgehog with earmuffs and cream scarf, bottom right violet fluffy fox with gold star. Keep all four complete individual silhouettes inside their precise quadrants and separated with wide empty transparent gutters. Each character should be centered in its own cell, 78% or less of the cell size. No pixels on the edges or across the center dividing axes. No scenery, words, motion lines, drop shadow, ground, props, effects, letters, stars outside their clothing, panel lines or dividers. True transparent background.",
+      "status": "accepted",
+      "notes": "Native alpha. The supplied 640 x 640 PNG is ready to build. Each of the four characters is in a separate quadrant.",
+      "references": [
+        {
+          "id": "idle",
+          "role": "character"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "kind": "sprite",
+      "usage": "Windows pet atlas, sitting down and napping",
+      "target_path": "assets/pets/sleep.png",
+      "raw_path": "assets/pets/raw/sleep.png",
+      "dimensions": "640x640",
+      "format": "png",
+      "transparent": true,
+      "alpha_strategy": "hard-cutout",
+      "prompt": "Use the reference idle sprite sheet and redraw these exact same four little winter companions in a new pose for the next frame of their animation. Same single square 2 by 2 transparent sprite sheet. Every character changes pose now. All 4 are asleep. Each peacefully sits curled up with head nestled low into scarf, little mittens tucked in front, legs pointing out in front with soles of boots showing, eyes completely shut in sleepy downward arcs (including robot with cyan shut eye arcs on black visor), content little closed mouths. No floating Z signs. Preserve their exact designs, colors, proportions, accessories, coats, outlines, shading and polished soft cel storybook style. Same grid assignment: top left mint pom pom beanie white robot, top right blue baby whale in orange scarf and blue pompom hat, bottom left russet spiky hedgehog with earmuffs and cream scarf, bottom right violet fluffy fox with gold star. Keep all four complete individual silhouettes inside their precise quadrants and separated with wide empty transparent gutters. Each character should be centered in its own cell, 78% or less of the cell size. No pixels on the edges or across the center dividing axes. No scenery, words, motion lines, drop shadow, ground, props, effects, letters, stars outside their clothing, panel lines or dividers. True transparent background.",
+      "status": "accepted",
+      "notes": "Native alpha. The supplied 640 x 640 PNG is ready to build. Each of the four characters is in a separate quadrant.",
+      "references": [
+        {
+          "id": "idle",
+          "role": "character"
+        }
+      ]
+    },
+    {
+      "id": "float",
+      "kind": "sprite",
+      "usage": "Windows pet atlas, being carried and thrown",
+      "target_path": "assets/pets/float.png",
+      "raw_path": "assets/pets/raw/float.png",
+      "dimensions": "640x640",
+      "format": "png",
+      "transparent": true,
+      "alpha_strategy": "hard-cutout",
+      "prompt": "Use the reference idle sprite sheet and redraw these exact same four little winter companions in a new pose for the next frame of their animation. Same single square 2 by 2 transparent sprite sheet. Every character changes pose now. All four are midair when gently picked up. Facing the viewer, feet dangling down with toes below and slightly apart, both arms straight out sideways, scarves fluttering to the side. Expression of delightful surprise, wide-open sparkly eyes and a tiny o-shaped mouth. The first robot has glowing cyan eyes. No hand holding them, no strings, no detached decorations. Preserve their exact designs, colors, proportions, accessories, coats, outlines, shading and polished soft cel storybook style. Same grid assignment: top left mint pom pom beanie white robot, top right blue baby whale in orange scarf and blue pompom hat, bottom left russet spiky hedgehog with earmuffs and cream scarf, bottom right violet fluffy fox with gold star. Keep all four complete individual silhouettes inside their precise quadrants and separated with wide empty transparent gutters. Each character should be centered in its own cell, 78% or less of the cell size. No pixels on the edges or across the center dividing axes. No scenery, words, motion lines, drop shadow, ground, props, effects, letters, stars outside their clothing, panel lines or dividers. True transparent background.",
+      "status": "accepted",
+      "notes": "Native alpha. The supplied 640 x 640 PNG is ready to build. Each of the four characters is in a separate quadrant.",
+      "references": [
+        {
+          "id": "idle",
+          "role": "character"
+        }
+      ]
+    }
+  ]
+}
